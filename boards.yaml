@@ -365,3 +365,13 @@ wavesharep443:
   # microphones are the Waveshare P4 86 panel's audio (docs/WAVESHAREP443.md).
   # Its extras under Screen settings, in this order (docs/SETTINGS.md, "A board's own settings").
   settings: [media_player, microphone, call_ringtone, do_not_disturb, call_voice_switching, microphone_gain, automatic_gain, echo_cancellation]
+
+wavesharep45:
+  file: wavesharep45.yaml
+  name: Waveshare
+  model: ESP32-P4-WIFI6-Touch-LCD-5
+  status: experimental
+  # The 5-inch 720 x 1280 board of the ESP32-P4-WIFI6-Touch-LCD series (HX8394 panel, GT911 touch). ESPHome has no
+  # HX8394 model, so its board file carries the panel's own init sequence and timings. Seen on glass on one unit:
+  # picture, touch, backlight and pages. Its speaker and microphones are the Waveshare P4 86 panel's audio, off until
+  # ESPHome's audio stack builds again.
