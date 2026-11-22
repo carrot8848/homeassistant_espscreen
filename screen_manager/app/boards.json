@@ -5725,6 +5725,32 @@
   "width": 800
  },
  "checkout/wavesharep45.yaml": {
+  "added_icons": {
+   "materialdesign_icons": [
+    "F036D",
+    "F03F5",
+    "F03FA",
+    "F0403",
+    "F0567",
+    "F0568",
+    "F05CB",
+    "F0A45",
+    "F0E46",
+    "F0ED4"
+   ],
+   "materialdesign_icons_mini": [
+    "F036D",
+    "F03F5",
+    "F03FA",
+    "F0403",
+    "F0567",
+    "F0568",
+    "F05CB",
+    "F0A45",
+    "F0E46",
+    "F0ED4"
+   ]
+  },
   "alert": {
    "line": 42,
    "title_line": 55
@@ -5760,6 +5786,9 @@
   "dpi": 294,
   "esphome": "2026.11.1",
   "features": [
+   "speaker",
+   "microphone",
+   "media_player",
    "bluetooth"
   ],
   "firmware": "0.84.0",
@@ -14838,6 +14867,32 @@
   "width": 800
  },
  "packages/wavesharep45.yaml": {
+  "added_icons": {
+   "materialdesign_icons": [
+    "F036D",
+    "F03F5",
+    "F03FA",
+    "F0403",
+    "F0567",
+    "F0568",
+    "F05CB",
+    "F0A45",
+    "F0E46",
+    "F0ED4"
+   ],
+   "materialdesign_icons_mini": [
+    "F036D",
+    "F03F5",
+    "F03FA",
+    "F0403",
+    "F0567",
+    "F0568",
+    "F05CB",
+    "F0A45",
+    "F0E46",
+    "F0ED4"
+   ]
+  },
   "alert": {
    "line": 42,
    "title_line": 55
@@ -14873,6 +14928,9 @@
   "dpi": 294,
   "esphome": "2026.11.1",
   "features": [
+   "speaker",
+   "microphone",
+   "media_player",
    "bluetooth"
   ],
   "firmware": "0.84.0",
@@ -18979,6 +19037,32 @@
   "width": 800
  },
  "wavesharep45": {
+  "added_icons": {
+   "materialdesign_icons": [
+    "F036D",
+    "F03F5",
+    "F03FA",
+    "F0403",
+    "F0567",
+    "F0568",
+    "F05CB",
+    "F0A45",
+    "F0E46",
+    "F0ED4"
+   ],
+   "materialdesign_icons_mini": [
+    "F036D",
+    "F03F5",
+    "F03FA",
+    "F0403",
+    "F0567",
+    "F0568",
+    "F05CB",
+    "F0A45",
+    "F0E46",
+    "F0ED4"
+   ]
+  },
   "alert": {
    "line": 42,
    "title_line": 55
@@ -19014,6 +19098,9 @@
   "dpi": 294,
   "esphome": "2026.11.1",
   "features": [
+   "speaker",
+   "microphone",
+   "media_player",
    "bluetooth"
   ],
   "firmware": "0.84.0",
