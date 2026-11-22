@@ -4791,6 +4791,28 @@
   "width": 720
  },
  "checkout/wavesharep45.yaml": {
+  "added_icons": {
+   "materialdesign_icons": [
+    "F036D",
+    "F03F5",
+    "F03FA",
+    "F0567",
+    "F0568",
+    "F05CB",
+    "F0A45",
+    "F0ED4"
+   ],
+   "materialdesign_icons_mini": [
+    "F036D",
+    "F03F5",
+    "F03FA",
+    "F0567",
+    "F0568",
+    "F05CB",
+    "F0A45",
+    "F0ED4"
+   ]
+  },
   "alert": {
    "line": 42,
    "title_line": 55
@@ -4824,9 +4846,12 @@
   "dimmable": true,
   "dpi": 294,
   "features": [
+   "speaker",
+   "microphone",
+   "media_player",
    "bluetooth"
   ],
-  "firmware": "0.61.0",
+  "firmware": "0.62.0",
   "fonts": {
    "headline": 47,
    "icon": 73,
@@ -12368,6 +12393,28 @@
   "width": 720
  },
  "packages/wavesharep45.yaml": {
+  "added_icons": {
+   "materialdesign_icons": [
+    "F036D",
+    "F03F5",
+    "F03FA",
+    "F0567",
+    "F0568",
+    "F05CB",
+    "F0A45",
+    "F0ED4"
+   ],
+   "materialdesign_icons_mini": [
+    "F036D",
+    "F03F5",
+    "F03FA",
+    "F0567",
+    "F0568",
+    "F05CB",
+    "F0A45",
+    "F0ED4"
+   ]
+  },
   "alert": {
    "line": 42,
    "title_line": 55
@@ -12401,9 +12448,12 @@
   "dimmable": true,
   "dpi": 294,
   "features": [
+   "speaker",
+   "microphone",
+   "media_player",
    "bluetooth"
   ],
-  "firmware": "0.61.0",
+  "firmware": "0.62.0",
   "fonts": {
    "headline": 47,
    "icon": 73,
@@ -15675,6 +15725,28 @@
   "width": 720
  },
  "wavesharep45": {
+  "added_icons": {
+   "materialdesign_icons": [
+    "F036D",
+    "F03F5",
+    "F03FA",
+    "F0567",
+    "F0568",
+    "F05CB",
+    "F0A45",
+    "F0ED4"
+   ],
+   "materialdesign_icons_mini": [
+    "F036D",
+    "F03F5",
+    "F03FA",
+    "F0567",
+    "F0568",
+    "F05CB",
+    "F0A45",
+    "F0ED4"
+   ]
+  },
   "alert": {
    "line": 42,
    "title_line": 55
@@ -15708,9 +15780,12 @@
   "dimmable": true,
   "dpi": 294,
   "features": [
+   "speaker",
+   "microphone",
+   "media_player",
    "bluetooth"
   ],
-  "firmware": "0.61.0",
+  "firmware": "0.62.0",
   "fonts": {
    "headline": 47,
    "icon": 73,
