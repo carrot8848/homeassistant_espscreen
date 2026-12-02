@@ -96,7 +96,6 @@ substitutions:
   # The inks with the board's setting Greys on (features/paper-greys.yaml states 4); 0: the panel has no such choice.
   PAPER_GREYS: "0"
   LVGL_WAITS_FOR_GLASS: "false"
-  FONT_TEXT_BPP: 4                                 # the text and digit fonts' bits a pixel (a number, as ESPHome reads it)
   # 0: the bedside clock takes the display step, never digits of its own (hardware/flash-4mb.yaml, looks/shared/digits.yaml).
   BEDSIDE_OWN_DIGITS: "1"
   # The touch test page (CALIBRATION_ON_BOOT); its sizes are the look's.
