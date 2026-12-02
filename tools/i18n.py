@@ -38,9 +38,14 @@ def generator():
 
 
 def languages():
-    """{code: data} of every language file, English first."""
+    """{code: data} of every translated language file, English first.
+
+    A file marked `_meta.planned` names a language the screens can be built in (its script and fonts) but that has no
+    texts yet: the build falls back to English key by key, and the checks here do not ask it for texts.
+    """
     found = {path.stem: json.loads(path.read_text(encoding='utf-8')) for path in sorted(FOLDER.glob('*.json'))
              if re.fullmatch(r'[a-z]{2,3}(-[A-Za-z0-9]{2,8})?', path.stem)}
+    found = {code: data for code, data in found.items() if not data.get('_meta', {}).get('planned')}
     return dict(sorted(found.items(), key=lambda item: (item[0] != 'en', item[0])))
 
 
@@ -109,7 +114,10 @@ def check():
         if '-' in code and code.split('-')[0] in langs:
             parent = dict(gen.flatten({k: v for k, v in langs[code.split('-')[0]].items() if k != '_meta'}))
             missing = [key for key in missing if key not in parent]
-        if code != 'en' and missing:
+        # A language the screens name but that is not translated yet: its file holds only _meta, so a build in it
+        # draws Home Assistant's words and the screen's own in English (the generator falls back key by key) while
+        # ESP Screens still knows its script.
+        if code != 'en' and missing and not data.get('_meta', {}).get('planned'):
             problems.append(f'{code}: missing translations: {", ".join(missing)}')
         for key, text in own.items():
             if key not in base or not isinstance(text, str):

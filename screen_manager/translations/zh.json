@@ -1,0 +1,11 @@
+{
+  "_meta": {
+    "name": "中文",
+    "english": "Chinese",
+    "script": "han",
+    "plural": "none",
+    "checked": false,
+    "planned": true
+  },
+  "screen": {}
+}
