@@ -4853,7 +4853,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.70.0",
+  "firmware": "0.72.0",
   "fonts": {
    "headline": 47,
    "icon": 73,
@@ -12460,7 +12460,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.70.0",
+  "firmware": "0.72.0",
   "fonts": {
    "headline": 47,
    "icon": 73,
@@ -15797,7 +15797,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.70.0",
+  "firmware": "0.72.0",
   "fonts": {
    "headline": 47,
    "icon": 73,
