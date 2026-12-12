@@ -1,0 +1,15 @@
+# Written by Tessera. Change plugins and icons in Tessera, not here.
+packages:
+  plugin_voice_assist:
+    url: https://github.com/maxgramser/tessera-plugins
+    ref: 3f01a3d528a0b31b2171dc2db612520067d30c81  # voice_assist 0.4.0
+    refresh: never
+    files:
+      - path: plugins/voice_assist/plugin.yaml
+external_components:
+  - source:
+      type: git
+      url: https://github.com/maxgramser/tessera-plugins
+      ref: 3f01a3d528a0b31b2171dc2db612520067d30c81
+      path: plugins/voice_assist/components
+    refresh: never
