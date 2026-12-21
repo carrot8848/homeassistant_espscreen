@@ -124,13 +124,13 @@ built in that language. To add a language of a script that has a list, add its c
 the letters it writes that the list lacks to both lists (Ukrainian adds Є, є, І, і, Ї, ї, Ґ and ґ). A new script takes a
 list of its own in both places, letters the text font (Roboto) has.
 
-A script Roboto has no letters for brings a font as well. Chinese (`han`, 1,094 letters: the first thousand characters by
-use, the words a house needs and the Chinese punctuation) takes Noto Sans SC, cut to those letters and the Latin ones by
-`fontTools` (`fonts/NotoSansSC-Regular-subset.otf` and `-Bold-subset.otf`, OFL): `FONT_TEXT_REGULAR`, `FONT_TEXT_BOLD`
-and `FONT_TEXT_MEDIUM` in `packages/core.yaml` swap the file on a screen built in Chinese, and `FONT_TEXT_BPP` reads
-those fonts at 2 bits a pixel; the thousand letters of the five sizes cost about 2.2 MB of a 16 MB board. Noto Sans SC
-carries no Latin Extended-A, so the letters of the shared list it lacks (Ą, ł, Ș and the rest) are copied into the two
-files from Noto Sans at the same weight, the family's Latin cuts.
+A script Roboto has no letters for brings a font as well. Chinese (`han`, 2,535 letters: the 2,500 characters of the
+common Chinese list, the words a house needs and the Chinese punctuation) takes Noto Sans SC, cut to those letters and
+the Latin ones by `fontTools` (`fonts/NotoSansSC-Regular-subset.otf` and `-Bold-subset.otf`, OFL): `FONT_TEXT_REGULAR`,
+`FONT_TEXT_BOLD` and `FONT_TEXT_MEDIUM` in `packages/core.yaml` swap the file on a screen built in Chinese, and
+`FONT_TEXT_BPP` reads those fonts at 2 bits a pixel; the letters of the five sizes cost about 5 MB of a 16 MB board.
+Noto Sans SC carries no Latin Extended-A, so a screen built in Chinese leaves those letters of the shared list out
+(`drawn_text.SC_GLYPHS`) instead of drawing a box for them, and every other screen keeps them in Roboto.
 
 ## The format
 

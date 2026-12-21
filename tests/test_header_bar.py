@@ -352,7 +352,9 @@ class ParityTests(unittest.TestCase):
         for name in PROFILES + ('packages/cyd.yaml', 'packages/guition.yaml'):
             text = profiles.resolved(name)
             for font in ('headline', 'watch_value', 'label', 'sublabel', 'sublabel_big'):
-                self.assertEqual(profiles.glyphs(text, font), set(header_bar.GLYPHS), (name, font))
+                # A screen built in Chinese takes GLYPHS alone: Noto Sans SC has no Latin Extended-A.
+                self.assertEqual(profiles.glyphs(text, font),
+                                 set(header_bar.GLYPHS) | set(header_bar.LATIN_EXTENDED), (name, font))
 
     def test_every_printable_ascii_character_is_drawn(self):
         # GitHub #147: an artist called "bbno$" lost the dollar (firmware 0.36.0 draws all of ASCII).

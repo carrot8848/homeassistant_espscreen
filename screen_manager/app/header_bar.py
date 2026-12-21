@@ -24,7 +24,7 @@ from core import (BAR_STATUS_FEATURE, BAR_STATUS_MIN_FIRMWARE, BATTERY_CONTENTS,
                   WIFI_CONTENTS, WIFI_SHOWS, epoch, header_items, local_clock, short, state_word)
 import i18n
 from i18n import TRANSLATIONS, screen_number, screen_t, t
-from drawn_text import GLYPHS, LEGACY_GLYPHS, SCRIPT_GLYPHS, drawable  # noqa: F401 (the sets are read from here)
+from drawn_text import GLYPHS, LATIN_EXTENDED, LEGACY_GLYPHS, SCRIPT_GLYPHS, drawable  # noqa: F401 (the sets are read from here)
 
 # The characters the screens' text fonts carry live in drawn_text.py, with the one rule for a text a screen can draw;
 # tests/test_header_bar.py keeps GLYPHS equal to the fonts under this name.
