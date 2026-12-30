@@ -76,7 +76,11 @@ def font_letters():
     text = CORE.read_text(encoding='utf-8')
     sets = [profiles.glyphs(text, font) for font in ('headline', 'watch_value', 'label', 'sublabel', 'sublabel_big')]
     sets = [letters for letters in sets if letters is not None]
-    return set.intersection(*sets) if sets else set()
+    # Latin Extended-A sits in SCRIPT_GLYPHS_LATIN, which a screen built in Chinese leaves out (Noto Sans SC has not
+    # its glyphs) and every other screen carries: a text written in a Latin script may use it.
+    extended = re.search(r'(?m)^  SCRIPT_GLYPHS_LATIN: .*else "([^"]*)"', text)
+    letters = set.intersection(*sets) if sets else set()
+    return letters | (set(extended.group(1)) if extended else set())
 
 
 def script_letters(script):
