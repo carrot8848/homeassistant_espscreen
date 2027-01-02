@@ -5791,7 +5791,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.84.0",
+  "firmware": "0.88.0",
   "fonts": {
    "headline": 47,
    "icon": 73,
@@ -5905,6 +5905,10 @@
   },
   "spacing": {
    "circle": 93,
+   "dock": [
+    154,
+    193
+   ],
    "gap": 12,
    "gap_y": 12,
    "margin": 16,
@@ -14933,7 +14937,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.84.0",
+  "firmware": "0.88.0",
   "fonts": {
    "headline": 47,
    "icon": 73,
@@ -15047,6 +15051,10 @@
   },
   "spacing": {
    "circle": 93,
+   "dock": [
+    154,
+    193
+   ],
    "gap": 12,
    "gap_y": 12,
    "margin": 16,
@@ -19103,7 +19111,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.84.0",
+  "firmware": "0.88.0",
   "fonts": {
    "headline": 47,
    "icon": 73,
@@ -19217,6 +19225,10 @@
   },
   "spacing": {
    "circle": 93,
+   "dock": [
+    154,
+    193
+   ],
    "gap": 12,
    "gap_y": 12,
    "margin": 16,
